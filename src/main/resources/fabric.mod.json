@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "donutmoney",
+  "version": "3.0.0",
+  "name": "Donut Money",
+  "description": "Shows DonutSMP flips for your budget and top selling items. Read-only.",
+  "environment": "client",
+  "entrypoints": { "client": ["dm.DonutMoney"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "26.4", "fabric-api": "*", "java": ">=25" }
+}
